@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="top-panel" aria-label="Game status">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <div>
+          <p class="eyebrow">Arcade Mode</p>
+          <h1>Neon Snake</h1>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span>High</span>
+          <strong id="highScore">0</strong>
+        </div>
+        <div class="stat">
+          <span>Speed</span>
+          <strong id="speed">1.0x</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="Snake game board">
+      <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-content">
+          <p id="overlayKicker">Ready</p>
+          <h2 id="overlayTitle">Press Start</h2>
+          <p id="overlayText">Use arrow keys or swipe to move. Space pauses and resumes.</p>
+          <button id="overlayButton" type="button">Start Game</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Game controls">
+      <button id="pauseButton" type="button">Pause</button>
+      <button id="restartButton" type="button">Restart</button>
+      <button id="soundButton" type="button" aria-pressed="true">Sound On</button>
+    </section>
+
+    <section class="mobile-pad" aria-label="Mobile movement controls">
+      <button type="button" data-direction="up" aria-label="Move up">↑</button>
+      <button type="button" data-direction="left" aria-label="Move left">←</button>
+      <button type="button" data-direction="down" aria-label="Move down">↓</button>
+      <button type="button" data-direction="right" aria-label="Move right">→</button>
+    </section>
+
+    <p class="hint">Arrow keys / WASD to move. Space to pause. Enter to restart.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
